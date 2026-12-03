@@ -128,6 +128,7 @@ header .nav-cta { margin: 0; white-space: nowrap; font-size: 13px; }
 .history .history-card { display: flex; flex-direction: column; gap: 0; padding: 0; border: 1px solid #d9e0e0; border-radius: 18px; overflow: hidden; background: #fff; }
 .history-card-logo { display: grid; place-items: center; height: 152px; padding: 24px; background: radial-gradient(ellipse at 50% 25%, #0FA60A30, var(--brand-dark) 85%), var(--brand-dark); }
 .history-card-logo img { display: block; width: min(100%, 290px); height: 100%; min-height: 0; object-fit: contain; }
+.history-card-logo.career-logo { background: #0d211a; }
 .history-card-content { padding: 24px; color: var(--brand-dark); }
 .history-card-content small { display: block; font-size: 13px; margin-bottom: 8px; color: #2c6417; }
 .history-card-content h3 { margin: 0 0 8px; color: var(--brand-dark); }
@@ -171,7 +172,10 @@ header .nav-cta { margin: 0; white-space: nowrap; font-size: 13px; }
 .offer-card h3 { font-size: 24px; letter-spacing: -.02em; }
 .offer-price { display: flex; flex-direction: column; gap: 8px; align-items: flex-start; margin: 24px 0; }
 .offer-price del { color: #66767a; font-size: 17px; }
+.offer-original { color: #66767a; font-size: 17px; }
+.offer-prefix { display: block; font-family: Montserrat, Arial, sans-serif; font-size: 16px; font-weight: 500; letter-spacing: 0; margin-bottom: 5px; }
 .offer-price strong { font-family: var(--heading); color: #090d0e; font-size: var(--text-price); font-weight: 700; line-height: 1; letter-spacing: -.035em; }
+.offer-installments { font-family: var(--heading); font-size: clamp(20px, 2vw, 25px); font-weight: 400; color: #626c67; line-height: 1.25; }
 .offer-price .offer-discount { color: #20551a; background: #e9f6de; border-radius: 8px; padding: 8px 12px; font-weight: 600; font-size: 13px; }
 .offer-benefits { border-top: 1px solid #d9e0e0; padding: 18px 0 2px; display: grid; gap: 12px; }
 .offer-benefits li { display: grid; grid-template-columns: 21px 1fr; gap: 10px; align-items: start; border: 0; padding: 0; font-size: 15px; }
