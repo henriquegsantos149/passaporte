@@ -43,7 +43,7 @@ main h3 { font-size: var(--text-card-heading); line-height: 1.3; letter-spacing:
 .button:hover { background: var(--brand-gradient); filter: brightness(1.1); }
 .site-top { position: sticky; top: 0; z-index: 10; }
 body { padding-bottom: var(--banner-height, 0px); }
-.promo-banner { position: fixed; inset: auto 0 0; z-index: 11; background: #e8f5df; color: #245623; padding: 7px 16px calc(7px + env(safe-area-inset-bottom)); text-align: center; font-size: 14px; font-weight: 600; line-height: 1.4; text-wrap: balance; }
+.promo-banner { position: fixed; inset: auto 0 0; z-index: 11; background: #e8f5df; color: #245623; padding: 14px 20px calc(14px + env(safe-area-inset-bottom)); text-align: center; font-size: clamp(16px, 1.5vw, 20px); font-weight: 600; line-height: 1.4; text-wrap: balance; }
 .promo-banner strong { white-space: nowrap; }
 header { position: relative; gap: 22px; }
 header nav { gap: 22px; flex-wrap: wrap; justify-content: center; }
