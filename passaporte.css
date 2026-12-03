@@ -54,6 +54,7 @@ header .nav-cta { margin: 0; white-space: nowrap; font-size: 13px; }
 .menu-toggle[aria-expanded="true"] .menu-toggle-icon::before { transform: rotate(45deg); }
 .menu-toggle[aria-expanded="true"] .menu-toggle-icon::after { transform: rotate(-45deg); }
 .button.mobile-cta { display: none; }
+.footer-copyright { font-size: 13px; color: #b8c0bc; text-align: right; }
 .hero {
  min-height: 100vh;
  min-height: 100dvh;
@@ -242,5 +243,6 @@ header .nav-cta { margin: 0; white-space: nowrap; font-size: 13px; }
  .faq-list details { padding: 12px 0; }
  .faq-list details p { padding-top: 6px; }
  footer { gap: 15px; padding-bottom: calc(84px + env(safe-area-inset-bottom)); }
+ .footer-copyright { font-size: 11px; }
  footer a { font-size: 13px; }
 }
