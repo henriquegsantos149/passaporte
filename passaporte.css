@@ -56,13 +56,14 @@ header .nav-cta { margin: 0; white-space: nowrap; font-size: 13px; }
 .button.mobile-cta { display: none; }
 .footer-copyright { font-size: 13px; color: #b8c0bc; text-align: right; }
 .hero {
- min-height: 100vh;
- min-height: 100dvh;
+ min-height: calc(100vh - var(--header-height, 76px));
+ min-height: calc(100dvh - var(--header-height, 76px));
  background: #090d0e;
 }
 .hero .intro h1 { font-size: var(--text-hero); line-height: 1.08; letter-spacing: -.035em; }
 .hero .intro h1 em { color: var(--brand-accent); }
 .hero .intro p { font-size: clamp(16px, 1.4vw, 18px); line-height: 1.65; }
+.gold-passport { display: block; width: 100%; max-width: 620px; height: auto; clip-path: inset(3.5% 10.4% 4.6% 8.6% round 4%); }
 .problem { background: white; }
 .problem .section-copy { margin-bottom: 28px; }
 .problem .grid article { border: 1px solid #d9e0e0; border-top: 3px solid var(--brand-primary); padding: 24px; border-radius: 14px; background: var(--brand-light); }
@@ -213,6 +214,7 @@ header .nav-cta { margin: 0; white-space: nowrap; font-size: 13px; }
  .button.mobile-cta { position: fixed; display: inline-flex; align-items: center; justify-content: center; z-index: 9; right: max(16px, env(safe-area-inset-right)); bottom: calc(16px + env(safe-area-inset-bottom)); margin: 0; padding: 14px 18px; min-height: 48px; max-width: calc(100% - 32px); border-radius: 12px; font-size: 13px; box-shadow: 0 8px 28px #0005; }
  .button span { margin-left: 6px; }
  .stage { min-height: 0; padding-block: 15px; }
+ .gold-passport { max-width: 380px; }
  .book { width: clamp(145px, 43vw, 180px); }
  .problem .grid article, #passaporte .grid article, .audience-grid article { padding: 19px; }
  .history-cards { grid-template-columns: 1fr; }
