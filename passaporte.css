@@ -54,6 +54,7 @@ header .nav-cta { margin: 0; white-space: nowrap; font-size: 13px; }
 .menu-toggle[aria-expanded="true"] .menu-toggle-icon::before { transform: rotate(45deg); }
 .menu-toggle[aria-expanded="true"] .menu-toggle-icon::after { transform: rotate(-45deg); }
 .button.mobile-cta { display: none; }
+.button.hero-mobile-cta { display: none; }
 .footer-copyright { font-size: 13px; color: #b8c0bc; text-align: right; }
 .hero {
  min-height: calc(100vh - var(--header-height, 76px));
@@ -176,6 +177,10 @@ header .nav-cta { margin: 0; white-space: nowrap; font-size: 13px; }
 .offer-prefix { display: block; font-family: Montserrat, Arial, sans-serif; font-size: 16px; font-weight: 500; letter-spacing: 0; margin-bottom: 5px; }
 .offer-price strong { font-family: var(--heading); color: #090d0e; font-size: var(--text-price); font-weight: 700; line-height: 1; letter-spacing: -.035em; }
 .offer-installments { font-family: var(--heading); font-size: clamp(20px, 2vw, 25px); font-weight: 400; color: #626c67; line-height: 1.25; }
+.installment-display { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px; line-height: 1.15; }
+.installment-display span { font-size: clamp(22px, 2.5vw, 28px); font-weight: 600; }
+.offer-price .installment-display strong { font-size: var(--text-price); }
+.offer-price.is-promotional #valor-passaporte { font-family: inherit; font-size: 17px; font-weight: 400; line-height: 1.4; letter-spacing: 0; }
 .offer-price .offer-discount { color: #20551a; background: #e9f6de; border-radius: 8px; padding: 8px 12px; font-weight: 600; font-size: 13px; }
 .offer-benefits { border-top: 1px solid #d9e0e0; padding: 18px 0 2px; display: grid; gap: 12px; }
 .offer-benefits li { display: grid; grid-template-columns: 21px 1fr; gap: 10px; align-items: start; border: 0; padding: 0; font-size: 15px; }
@@ -213,9 +218,10 @@ header .nav-cta { margin: 0; white-space: nowrap; font-size: 13px; }
  .hero { align-content: center; padding-block: 30px 36px; gap: 20px; text-align: center; }
  .hero .intro h1 { margin: 0 0 16px; }
  .hero .intro p { font-size: 15px; max-width: 42ch; margin-inline: auto; }
- .hero .button { display: none; }
+ .hero .intro .button { display: none; }
+ .hero .button.hero-mobile-cta { display: inline-flex; justify-content: center; align-items: center; width: 100%; max-width: 340px; margin: 0 auto; padding: 15px 12px; }
  .closing .button { width: 100%; max-width: 340px; padding: 15px 12px; margin-top: 22px; }
- .button.mobile-cta { position: fixed; display: inline-flex; align-items: center; justify-content: center; z-index: 9; right: max(16px, env(safe-area-inset-right)); bottom: calc(16px + env(safe-area-inset-bottom)); margin: 0; padding: 14px 18px; min-height: 48px; max-width: calc(100% - 32px); border-radius: 12px; font-size: 13px; box-shadow: 0 8px 28px #0005; }
+ .button.mobile-cta.is-visible { position: fixed; display: inline-flex; align-items: center; justify-content: center; z-index: 9; right: max(16px, env(safe-area-inset-right)); bottom: calc(16px + env(safe-area-inset-bottom)); margin: 0; padding: 14px 18px; min-height: 48px; max-width: calc(100% - 32px); border-radius: 12px; font-size: 13px; box-shadow: 0 8px 28px #0005; }
  .button span { margin-left: 6px; }
  .stage { min-height: 0; padding-block: 15px; }
  .gold-passport { max-width: 380px; }
