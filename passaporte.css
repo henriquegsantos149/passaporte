@@ -84,9 +84,9 @@ header .nav-cta { margin: 0; white-space: nowrap; font-size: 13px; }
  filter: none;
  background:
   linear-gradient(90deg, #090d0e 0%, #090d0ee0 28%, #090d0e30 70%, transparent 100%),
-  radial-gradient(ellipse at 93% 68%, #0FA60A35 0%, transparent 58%),
-  radial-gradient(ellipse at 76% -15%, #9ABF4B24 0%, transparent 52%),
-  #010a04;
+  radial-gradient(ellipse at 93% 68%, #0FA60A18 0%, transparent 58%),
+  radial-gradient(ellipse at 76% -15%, #9ABF4B10 0%, transparent 52%),
+  #030605;
 }
 .hero::after {
  content: "";
@@ -95,7 +95,7 @@ header .nav-cta { margin: 0; white-space: nowrap; font-size: 13px; }
  z-index: -1;
  border-radius: 50%;
  transform: rotate(-28deg);
- background: repeating-radial-gradient(ellipse at center, transparent 0 29px, #9ABF4B20 30px 31px, transparent 32px 50px);
+ background: repeating-radial-gradient(ellipse at center, transparent 0 29px, #9ABF4B10 30px 31px, transparent 32px 50px);
  mask-image: linear-gradient(110deg, transparent 9%, #000 55%, #000);
  pointer-events: none;
 }
@@ -220,7 +220,7 @@ header .nav-cta { margin: 0; white-space: nowrap; font-size: 13px; }
  .history-cards { grid-template-columns: 1fr; }
  .history-card-logo { height: 128px; padding: 18px; }
  .history-card-content { padding: 20px; }
- .hero::before { background: radial-gradient(ellipse at 85% 90%, #0FA60A35, transparent 65%), linear-gradient(170deg, #090d0e 0%, #010a04 100%); }
+ .hero::before { background: radial-gradient(ellipse at 85% 90%, #0FA60A18, transparent 65%), linear-gradient(170deg, #090d0e 0%, #030605 100%); }
  .hero::after { inset: 24% -70% -55% -30%; opacity: .65; }
  .agenda li { grid-template-columns: 1fr; gap: 6px; padding: 16px 0; }
  .filter { width: 100%; margin-bottom: 24px; gap: 8px; }
