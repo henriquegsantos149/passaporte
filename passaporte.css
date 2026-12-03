@@ -20,7 +20,7 @@ h1 em{font:inherit;color:var(--gold)}.hero p{color:#e6e8e6;font-size:clamp(16px,
 @media(max-width:700px){.hero{grid-template-columns:1fr;padding-block:44px 28px;gap:20px}.stage{min-height:250px}.book{width:155px}.cover img{width:42%}.globe{width:36px;height:36px}.hero h1{font-size:clamp(52px,12vw,78px)}.hero h1 br{display:none}.hero h1 em:before{content:" "}.hero p{max-width:42ch}.edition{font-size:8px}.edition b{font-size:11px}.booktitle{font-size:12px}.hero .button{margin-top:20px}.hero:before{opacity:.4}.filter{flex-wrap:wrap}.logo{width:90px}nav{gap:9px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important;scroll-behavior:auto!important}.stage:hover .book{transform:rotateY(-14deg) rotateZ(9deg)}}
 
-html { scroll-padding-top: 100px; }
+html { scroll-padding-top: calc(var(--header-height, 86px) + 14px); }
 :root {
  --brand-dark: #090d0e;
  --brand-light: #F2F2F2;
@@ -41,7 +41,10 @@ main h2 { font-size: var(--text-heading); line-height: 1.15; letter-spacing: -.0
 main h3 { font-size: var(--text-card-heading); line-height: 1.3; letter-spacing: -.015em; }
 .button { font-size: 15px; line-height: 1.4; background: var(--brand-gradient); color: var(--brand-dark); }
 .button:hover { background: var(--brand-gradient); filter: brightness(1.1); }
-header { position: sticky; top: 0; z-index: 10; gap: 22px; }
+.site-top { position: sticky; top: 0; z-index: 10; }
+.promo-banner { background: #e8f5df; color: #245623; padding: 7px 16px; text-align: center; font-size: 14px; font-weight: 600; line-height: 1.4; text-wrap: balance; }
+.promo-banner strong { white-space: nowrap; }
+header { position: relative; gap: 22px; }
 header nav { gap: 22px; flex-wrap: wrap; justify-content: center; }
 header .nav-cta { margin: 0; white-space: nowrap; font-size: 13px; }
 .menu-toggle { display: none; align-items: center; justify-content: center; width: 44px; height: 44px; border: 1px solid #35403d; border-radius: 9px; background: transparent; color: white; cursor: pointer; }
